@@ -1,5 +1,7 @@
 <?php
-    //ocupo hacer una prueba porque tengo que probarlo 
+
+// ocupo hacer una prueba porque tengo que probarlo
+
 namespace App\Http\Controllers;
 
 use Illuminate\Http\JsonResponse;
